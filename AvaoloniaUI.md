@@ -14,5 +14,25 @@ https://avaloniaui.net/
 ### Showcases
 Some Showcases (taken from https://github.com/AvaloniaUI/Avalonia#readme)
 
-https://user-images.githubusercontent.com/73962626/221691078-7f180111-4421-415d-841b-b95860813af2.mp4
+![ezgif com-video-to-gif (1)](https://user-images.githubusercontent.com/73962626/221692018-f6c765cf-fdd2-486d-b609-edd457aced06.gif)
 
+### Getting Started
+## Install AvaloniaUI Templates
+Avalonia UI templates can be installed using the Visual Studio PM (Package Manger) Console with the following code:
+
+`dotnet new -i Avalonia.Templates`
+
+## Create a new AvaloniaUI application
+A new application can be created either by 
+
+* Using Visual Studio->Create anew project->Avalonia Application
+
+![image](https://user-images.githubusercontent.com/73962626/221693144-548d1d03-0051-4f59-becf-1d8df3112cf9.png)
+
+* Or by executing the command below:
+
+`dotnet new avalonia.mvvm -n MyAvaloniaApp`
+
+To run the application, following command can be executed:
+
+`dotnet run --project MyAvaloniaApp`
