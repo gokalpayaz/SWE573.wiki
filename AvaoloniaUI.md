@@ -1,11 +1,11 @@
-### What is AvaloniaUI?
+# What is AvaloniaUI?
 https://avaloniaui.net/
 
 With the help of the cross-platform UI framework AvaloniaUI for.NET, programmers may design desktop applications that work with Windows, macOS, Linux as well as mobile platforms (iOS, Android). A robust collection of controls, a flexible layout system, and a modern, responsive user interface are all part of its design. As most widely used .NET desktop projects such as WPF and WinForms can only work within Windows OS. Ability to work cross-platform is one of the most important advantegous of Avalonia.
 ![image](https://user-images.githubusercontent.com/73962626/221687073-aaa38ad1-da6b-4b8d-87d7-def30c283fc5.png)
 
 
-### Features
+# Features
 * Avalonia is a cross-platform UI that can run on Windows, macOS, Linux, iOS, Android.
 * just like WPF, AvaloniaUI uses XAML (eXtensible Application Markup Language) to interpret UI code which makes it easy and flexible to create sophisticated layout.
 * The framework provides a highly flexible styling system that allows developers to customize the appearance of controls, including their layout, colors, and fonts.
@@ -14,12 +14,12 @@ With the help of the cross-platform UI framework AvaloniaUI for.NET, programmers
 * The framework is designed to support high DPI displays, ensuring that UI elements look sharp and crisp on high-resolution screens.
 
 
-### Showcases
+##Showcases
 Some Showcases (taken from https://github.com/AvaloniaUI/Avalonia#readme)
 
 ![ezgif com-video-to-gif (1)](https://user-images.githubusercontent.com/73962626/221692018-f6c765cf-fdd2-486d-b609-edd457aced06.gif)
 
-### Getting Started
+# Getting Started
 ## Install AvaloniaUI Templates
 Avalonia UI templates can be installed using the Visual Studio PM (Package Manger) Console with the following code:
 
