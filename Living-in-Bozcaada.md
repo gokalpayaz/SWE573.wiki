@@ -15,3 +15,10 @@ Unfortunately, my job was a temporary one. I had to leave the island at the end 
 * Should we implement a map where user choose locations by picking them on the map?
 * What kind of filters should there be to filter out places?
 * Should it be a web/mobile or desktop application?
+ 
+## Draft Requirements
+* App shall be a web application.
+* App shall allow location filtering.
+* App shall allow users to comment other user's posts.
+* Where timeline feature is enabled, app shall provide a location timeline.
+* If inappropriate post is submitted, then the system shall avoid publishing the post.
