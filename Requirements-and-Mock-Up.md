@@ -26,5 +26,9 @@
 * While user is not logged in, the system shall now allows user to create posts.
 
 ## Mock-Up
+### Landing Page
+![image](https://user-images.githubusercontent.com/73962626/225054346-1dc4ee79-585e-496b-b4e4-733157365e8b.png)
+### Sing-Up Page
+![image](https://user-images.githubusercontent.com/73962626/225055253-dfa00328-6d7f-4be8-8be0-c776cffb9b4c.png)
 
 
