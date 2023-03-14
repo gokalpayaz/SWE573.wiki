@@ -33,5 +33,4 @@
 ### Main Page
 ![image](https://user-images.githubusercontent.com/73962626/225069600-58e4b326-6b21-4e75-862d-1b4e5b78b2e6.png)
 ### Memory Page
-![image](https://user-images.githubusercontent.com/73962626/225075110-a2f2c33d-03ca-4124-85e2-fa28be308628.png)
-
+![image](https://user-images.githubusercontent.com/73962626/225076257-4de165a4-c33d-4c72-8360-ba7270453f02.png)
