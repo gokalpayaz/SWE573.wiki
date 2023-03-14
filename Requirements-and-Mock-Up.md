@@ -29,6 +29,6 @@
 ### Landing Page
 ![image](https://user-images.githubusercontent.com/73962626/225054346-1dc4ee79-585e-496b-b4e4-733157365e8b.png)
 ### Sing-Up Page
-![image](https://user-images.githubusercontent.com/73962626/225070239-2885fa3b-d494-406b-8288-41699ab32fb5.png)
+![image](https://user-images.githubusercontent.com/73962626/225071282-c400b05d-962a-4ccd-9c55-55ff059a4f6b.png)
 ### Main Page
 ![image](https://user-images.githubusercontent.com/73962626/225069600-58e4b326-6b21-4e75-862d-1b4e5b78b2e6.png)
