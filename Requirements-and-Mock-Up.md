@@ -31,6 +31,5 @@
 ### Sing-Up Page
 ![image](https://user-images.githubusercontent.com/73962626/225055253-dfa00328-6d7f-4be8-8be0-c776cffb9b4c.png)
 ### Main Page
-![image](https://user-images.githubusercontent.com/73962626/225059692-0ae3d0ad-e783-4d93-9954-d614493fe7df.png)
-
+![image](https://user-images.githubusercontent.com/73962626/225060936-3e1e6961-811f-485b-a160-e9537c80360e.png)
 
