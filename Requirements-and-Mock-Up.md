@@ -13,7 +13,7 @@
 1. System shall allow users to post unlimited text.
 1. System shall allow users to search stories based on locations.
 1. System shall allow users to search stories based on story tags.
-1. System shall allow users to search stories based on story date.
+1. System shall allow users to search stories based on specific date, time interval or seasons.
 1. System shall allow users to search stories based on content.
 1. System shall allow users to search stories based on user name.
 1. System shall allow users to combine search filters.
