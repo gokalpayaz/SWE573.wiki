@@ -27,10 +27,12 @@ While user is not logged in, the system shall now allows user to create posts.
 
 ## Mock-Up
 ### Landing Page
-![image](https://user-images.githubusercontent.com/73962626/225054346-1dc4ee79-585e-496b-b4e4-733157365e8b.png)
+![image](https://user-images.githubusercontent.com/73962626/228246929-15434edd-1da1-4f70-b4ba-438683f5b256.png)
 ### Sing-Up Page
-![image](https://user-images.githubusercontent.com/73962626/225071282-c400b05d-962a-4ccd-9c55-55ff059a4f6b.png)
+![image](https://user-images.githubusercontent.com/73962626/228247083-7d8ff4ef-0708-40c0-92e8-20b45485a8fc.png)
 ### Search Page
-![image](https://user-images.githubusercontent.com/73962626/228231693-a51cd01e-5f0e-48f6-8ac0-fe36380f5cd9.png)
+![image](https://user-images.githubusercontent.com/73962626/228247170-c7f11765-427d-4a6c-a2b7-99b3fdb48a0a.png)
 ### Memory Page
-![image](https://user-images.githubusercontent.com/73962626/228233648-38b8c844-bcb5-44ff-9f9a-6fe296b8a613.png)
+![image](https://user-images.githubusercontent.com/73962626/228247535-5ebde53c-0950-4245-be18-6dee7194b8f5.png)
+### New Post Page
+![image](https://user-images.githubusercontent.com/73962626/228247649-034d1d36-c5f4-41b9-a47f-8c1b268694d7.png)
