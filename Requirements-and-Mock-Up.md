@@ -31,6 +31,6 @@ While user is not logged in, the system shall now allows user to create posts.
 ### Sing-Up Page
 ![image](https://user-images.githubusercontent.com/73962626/225071282-c400b05d-962a-4ccd-9c55-55ff059a4f6b.png)
 ### Main Page
-![image](https://user-images.githubusercontent.com/73962626/225069600-58e4b326-6b21-4e75-862d-1b4e5b78b2e6.png)
+![image](https://user-images.githubusercontent.com/73962626/228225945-fffedea4-f1bb-4251-a40e-9a142eb52fec.png)
 ### Memory Page
 ![image](https://user-images.githubusercontent.com/73962626/225076257-4de165a4-c33d-4c72-8360-ba7270453f02.png)
