@@ -33,4 +33,4 @@ While user is not logged in, the system shall now allows user to create posts.
 ### Main Page
 ![image](https://user-images.githubusercontent.com/73962626/228225945-fffedea4-f1bb-4251-a40e-9a142eb52fec.png)
 ### Memory Page
-![image](https://user-images.githubusercontent.com/73962626/225076257-4de165a4-c33d-4c72-8360-ba7270453f02.png)
+![image](https://user-images.githubusercontent.com/73962626/228226836-d5ae7ea4-61b7-4c9a-a127-d95de2038a5c.png)
