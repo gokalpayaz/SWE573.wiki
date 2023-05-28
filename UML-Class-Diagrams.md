@@ -1,1 +1,1 @@
-![image](https://github.com/gokalpayaz/SWE573/assets/73962626/0225f826-2e7e-4b3a-b2b1-65716ccf4be9)
+![28052023_UML](https://github.com/gokalpayaz/SWE573/assets/73962626/180af74e-87c6-42a2-adec-d5bf85d65064)
