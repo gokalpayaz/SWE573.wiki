@@ -1,1 +1,1 @@
-![image](https://user-images.githubusercontent.com/73962626/235686893-0a533d07-a6c7-4349-bc84-dcaa87205f2e.png)
+![image](https://github.com/gokalpayaz/SWE573/assets/73962626/0225f826-2e7e-4b3a-b2b1-65716ccf4be9)
